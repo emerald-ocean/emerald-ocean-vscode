@@ -288,7 +288,11 @@
         "constant.other.rune",
         "string.quoted.rune punctuation.definition.string",
         "string.quoted.single.char.rust punctuation.definition.char.rust",
-        "string.quoted.single.java punctuation.definition.string"
+        "string.quoted.single.java punctuation.definition.string",
+        "punctuation.definition.bracket.named-array.shell",
+        "entity.other.attribute-name.bracket.shell",
+        "meta.expression.assignment.modified.shell punctuation.definition.assignment.shell",
+        "punctuation.definition.arbitrary-repetition.shell"
       ],
       "settings": {
         "foreground": "{{.biolume4}}"
@@ -394,7 +398,9 @@
         "constant.other.character-class.regexp",
         "constant.other.placeholder",
         "punctuation.definition.template-expression",
-        "constant.character.format"
+        "constant.character.format",
+        "punctuation.definition.string.heredoc",
+        "string.unquoted.path.redirect.shell"
       ],
       "settings": {
         "foreground": "{{.emerald4}}"
@@ -422,7 +428,8 @@
         "support.constant",
         "constant.numeric entity.name.type.numeric.rust",
         "constant.numeric.decimal.rust punctuation.separator.dot.decimal.rust",
-        "constant.numeric.decimal.rust keyword.operator.exponent.rust"
+        "constant.numeric.decimal.rust keyword.operator.exponent.rust",
+        "variable.language.special.shell"
       ],
       "settings": {
         "foreground": "{{.foam5}}"
@@ -570,6 +577,97 @@
       }
     },
     {
+      "name": "Shell arguments",
+      "scope": [
+        "string.unquoted.argument.shell",
+        "string.unquoted.argument.shell variable.language.special.wildcard.shell",
+        "string.unquoted.pattern.shell",
+        "string.unquoted.pattern.shell string.regexp.unquoted.shell"
+      ],
+      "settings": {
+        "foreground": "{{.foam4}}",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Shell flags",
+      "scope": [
+        "constant.other.option"
+      ],
+      "settings": {
+        "foreground": "{{.anemone4}}",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Shell flag values in quotes",
+      "scope": [
+        "constant.other.option string.quoted.double.shell",
+        "constant.other.option string.quoted.single.shell",
+        "constant.other.option punctuation.definition.string"
+      ],
+      "settings": {
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Shell special parameters and numbers",
+      "scope": [
+        "variable.parameter.positional.all.shell",
+        "constant.numeric.integer.shell"
+      ],
+      "settings": {
+        "foreground": "{{.foam5}}",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Shell variables",
+      "scope": [
+        "variable.other.normal.shell",
+        "variable.other.assignment.shell",
+        "variable.parameter.positional.shell",
+        "variable.other.for.shell"
+      ],
+      "settings": {
+        "foreground": "{{.sea4}}",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Shell control flow",
+      "scope": [
+        "keyword.operator.pipe.shell",
+        "punctuation.separator.statement.and.shell",
+        "punctuation.separator.statement.or.shell",
+        "keyword.operator.redirect.shell",
+        "keyword.operator.herestring.shell",
+        "punctuation.separator.statement.background.shell"
+      ],
+      "settings": {
+        "foreground": "{{.emerald3}}"
+      }
+    },
+    {
+      "name": "Shell interpolation",
+      "scope": [
+        "punctuation.definition.variable.shell variable.other.normal.shell",
+        "punctuation.definition.variable.shell variable.parameter.positional.shell",
+        "punctuation.definition.variable.shell variable.parameter.positional.all.shell",
+        "punctuation.definition.variable.shell variable.language.special.shell",
+        "punctuation.definition.subshell.single.shell",
+        "punctuation.definition.evaluation.backticks.shell",
+        "punctuation.definition.arithmetic.begin.shell",
+        "punctuation.definition.arithmetic.end.shell",
+        "string.interpolated.process-substitution.shell > punctuation.definition.string",
+        "punctuation.definition.variable.shell"
+      ],
+      "settings": {
+        "foreground": "{{.emerald4}}",
+        "fontStyle": ""
+      }
+    },
+    {
       "name": "Fields and properties",
       "scope": [
         "variable.other.enummember",
@@ -625,6 +723,8 @@
         "variable.other.metavariable.name.rust",
         "keyword.operator.macro.dollar.rust",
         "punctuation.definition.annotation.java",
+        "meta.shebang.shell",
+        "punctuation.definition.comment.shebang.shell",
         "meta.declaration.annotation.java storage.modifier.java"
       ],
       "settings": {

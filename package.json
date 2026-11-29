@@ -83,6 +83,27 @@
         ]
       },
       {
+        "scopeName": "shell-expansions.injection",
+        "path": "./syntaxes/shell-expansions.tmLanguage.json",
+        "injectTo": [
+          "source.shell"
+        ]
+      },
+      {
+        "scopeName": "shell-words.injection",
+        "path": "./syntaxes/shell-words.tmLanguage.json",
+        "injectTo": [
+          "source.shell"
+        ]
+      },
+      {
+        "scopeName": "shell-ansi-c.injection",
+        "path": "./syntaxes/shell-ansi-c.tmLanguage.json",
+        "injectTo": [
+          "source.shell"
+        ]
+      },
+      {
         "scopeName": "rust-closures.injection",
         "path": "./syntaxes/rust-closures.tmLanguage.json",
         "injectTo": [

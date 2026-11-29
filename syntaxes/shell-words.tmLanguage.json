@@ -1,0 +1,48 @@
+{
+  "scopeName": "shell-words.injection",
+  "injectionSelector": "L:source.shell -string.quoted -comment",
+  "patterns": [
+    {
+      "match": "(?<=\\bprintf )(?:(--|-v\\s+\\w+)\\s+)?(')([^']*)(')",
+      "captures": {
+        "1": {
+          "name": "string.unquoted.argument.shell constant.other.option"
+        },
+        "2": {
+          "name": "string.quoted.single.shell punctuation.definition.string.begin.shell"
+        },
+        "3": {
+          "name": "string.quoted.single.shell",
+          "patterns": [
+            {
+              "match": "%%"
+            },
+            {
+              "match": "%(?:\\d+\\$)?[-+ #0']*(?:\\d+|\\*)?(?:\\.(?:\\d+|\\*)?)?(?:hh|h|ll|l|j|z|t|L|w|I64|I32|I)?[a-zA-Z]",
+              "name": "constant.other.placeholder"
+            }
+          ]
+        },
+        "4": {
+          "name": "string.quoted.single.shell punctuation.definition.string.end.shell"
+        }
+      }
+    },
+    {
+      "match": "(?<==)\\d+(?=[\\s;)&|]|$)",
+      "name": "constant.numeric.integer.shell"
+    },
+    {
+      "match": "(?<==)[^\\s;'\"$()`]+",
+      "name": "string.unquoted.shell"
+    },
+    {
+      "match": "(?<=>)\\s*([^\\s;|&<>()'\"`$]+)",
+      "captures": {
+        "1": {
+          "name": "string.unquoted.path.redirect.shell"
+        }
+      }
+    }
+  ]
+}
