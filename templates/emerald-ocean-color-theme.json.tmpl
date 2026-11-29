@@ -233,6 +233,36 @@
       }
     },
     {
+      "name": "Doc comment tags",
+      "scope": [
+        "storage.type.class.jsdoc",
+        "storage.type.class.jsdoc punctuation.definition.block.tag.jsdoc"
+      ],
+      "settings": {
+        "foreground": "{{.anemone4}}"
+      }
+    },
+    {
+      "name": "Doc comment tag brackets",
+      "scope": [
+        "punctuation.definition.bracket.curly.begin.jsdoc",
+        "punctuation.definition.bracket.curly.end.jsdoc"
+      ],
+      "settings": {
+        "foreground": "{{.emerald4}}"
+      }
+    },
+    {
+      "name": "Doc comment names",
+      "scope": [
+        "entity.name.type.instance.jsdoc",
+        "variable.other.jsdoc"
+      ],
+      "settings": {
+        "foreground": "{{.sea4}}"
+      }
+    },
+    {
       "name": "TODO",
       "scope": [
         "comment.line.todo",
@@ -312,6 +342,12 @@
         "constant.language.boolean.false.ts",
         "constant.language.boolean.true.tsx",
         "constant.language.boolean.false.tsx",
+        "constant.language.null.js",
+        "constant.language.undefined.js",
+        "constant.language.null.ts",
+        "constant.language.undefined.ts",
+        "constant.language.null.tsx",
+        "constant.language.undefined.tsx",
         "constant.language.boolean.go",
         "constant.language.null.go",
         "constant.language.iota.go"
