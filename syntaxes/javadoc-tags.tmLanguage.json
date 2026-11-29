@@ -1,0 +1,62 @@
+{
+  "scopeName": "javadoc-tags.injection",
+  "injectionSelector": "L:comment.block.javadoc.java",
+  "patterns": [
+    {
+      "match": "(@param)(\\s+)(<)(\\w+)(>)",
+      "captures": {
+        "1": {
+          "name": "keyword.other.documentation.javadoc.java"
+        },
+        "3": {
+          "name": "punctuation.definition.bracket.javadoc"
+        },
+        "4": {
+          "name": "variable.parameter.type.javadoc"
+        },
+        "5": {
+          "name": "punctuation.definition.bracket.javadoc"
+        }
+      }
+    },
+    {
+      "match": "(\\{)(@(?:code|literal))(\\s[^}]*)?(\\})",
+      "captures": {
+        "1": {
+          "name": "punctuation.definition.bracket.javadoc"
+        },
+        "2": {
+          "name": "keyword.other.documentation.javadoc.java"
+        },
+        "3": {
+          "name": "markup.inline.raw.javadoc"
+        },
+        "4": {
+          "name": "punctuation.definition.bracket.javadoc"
+        }
+      }
+    },
+    {
+      "match": "(\\{)(@\\w+)(\\s[^}]*)?(\\})",
+      "captures": {
+        "1": {
+          "name": "punctuation.definition.bracket.javadoc"
+        },
+        "2": {
+          "name": "keyword.other.documentation.javadoc.java"
+        },
+        "3": {
+          "patterns": [
+            {
+              "match": "[A-Za-z_$][\\w$]*",
+              "name": "variable.other.reference.javadoc"
+            }
+          ]
+        },
+        "4": {
+          "name": "punctuation.definition.bracket.javadoc"
+        }
+      }
+    }
+  ]
+}

@@ -53,7 +53,8 @@
           "source.js",
           "source.js.jsx",
           "source.ts",
-          "source.tsx"
+          "source.tsx",
+          "source.java"
         ]
       },
       {
@@ -72,6 +73,20 @@
           "source.ts",
           "source.tsx",
           "source.go"
+        ]
+      },
+      {
+        "scopeName": "java-statements.injection",
+        "path": "./syntaxes/java-statements.tmLanguage.json",
+        "injectTo": [
+          "source.java"
+        ]
+      },
+      {
+        "scopeName": "javadoc-tags.injection",
+        "path": "./syntaxes/javadoc-tags.tmLanguage.json",
+        "injectTo": [
+          "source.java"
         ]
       }
     ]

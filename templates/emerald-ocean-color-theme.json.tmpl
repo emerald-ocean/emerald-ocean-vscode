@@ -235,6 +235,7 @@
     {
       "name": "Doc comment tags",
       "scope": [
+        "keyword.other.documentation.javadoc.java",
         "storage.type.class.jsdoc",
         "storage.type.class.jsdoc punctuation.definition.block.tag.jsdoc"
       ],
@@ -245,6 +246,7 @@
     {
       "name": "Doc comment tag brackets",
       "scope": [
+        "punctuation.definition.bracket.javadoc",
         "punctuation.definition.bracket.curly.begin.jsdoc",
         "punctuation.definition.bracket.curly.end.jsdoc"
       ],
@@ -255,6 +257,10 @@
     {
       "name": "Doc comment names",
       "scope": [
+        "comment.block.javadoc.java variable.parameter.java",
+        "comment.block.javadoc.java entity.name.type.class.java",
+        "variable.parameter.type.javadoc",
+        "variable.other.reference.javadoc",
         "entity.name.type.instance.jsdoc",
         "variable.other.jsdoc"
       ],
@@ -280,7 +286,8 @@
         "string.template",
         "string.regexp",
         "constant.other.rune",
-        "string.quoted.rune punctuation.definition.string"
+        "string.quoted.rune punctuation.definition.string",
+        "string.quoted.single.java punctuation.definition.string"
       ],
       "settings": {
         "foreground": "{{.biolume4}}"
@@ -342,6 +349,7 @@
         "constant.language.boolean.false.ts",
         "constant.language.boolean.true.tsx",
         "constant.language.boolean.false.tsx",
+        "constant.language.java",
         "constant.language.null.js",
         "constant.language.undefined.js",
         "constant.language.null.ts",
@@ -410,7 +418,10 @@
         "keyword.operator.expression",
         "storage",
         "storage.modifier",
-        "variable.language"
+        "variable.language",
+        "entity.name.label",
+        "keyword.operator.instanceof.java",
+        "storage.type.generic.wildcard.java"
       ],
       "settings": {
         "foreground": "{{.emerald4}}"
@@ -435,7 +446,9 @@
         "keyword.control.from",
         "storage.type",
         "support.type.primitive",
-        "support.type.builtin"
+        "support.type.builtin",
+        "keyword.other.import.java",
+        "keyword.other.package.java"
       ],
       "settings": {
         "foreground": "{{.emerald3}}"
@@ -571,7 +584,9 @@
         "punctuation.decorator",
         "meta.attribute",
         "meta.preprocessor",
-        "keyword.control.directive"
+        "keyword.control.directive",
+        "punctuation.definition.annotation.java",
+        "meta.declaration.annotation.java storage.modifier.java"
       ],
       "settings": {
         "foreground": "{{.anemone4}}"
@@ -768,6 +783,16 @@
     },
     "string": "{{.biolume4}}",
     "number": "{{.foam5}}",
-    "operator": "{{.foam3}}"
+    "operator": "{{.foam3}}",
+    "keyword.documentation:java": {
+      "foreground": "{{.anemone4}}",
+      "italic": true
+    },
+    "variable:java": {
+      "foreground": "{{.foam5}}",
+      "italic": false
+    },
+    "property.readonly.static:java": "{{.biolume3}}",
+    "*.documentation:java": "{{.sea4}}"
   }
 }

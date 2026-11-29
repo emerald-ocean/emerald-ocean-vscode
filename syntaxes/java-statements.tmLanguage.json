@@ -1,0 +1,44 @@
+{
+  "scopeName": "java-statements.injection",
+  "injectionSelector": "L:meta.method.body.java -string -comment",
+  "patterns": [
+    {
+      "match": "^\\s*(?!(?:case|default)\\b)([A-Za-z_$][\\w$]*)\\s*(:)(?!:)(?=\\s*(?:for|while|do|switch|if|try|synchronized|\\{|$))",
+      "captures": {
+        "1": {
+          "name": "entity.name.label.java"
+        },
+        "2": {
+          "name": "punctuation.separator.label.java"
+        }
+      }
+    },
+    {
+      "match": "\\b(break|continue)\\s+([A-Za-z_$][\\w$]*)",
+      "captures": {
+        "1": {
+          "name": "keyword.control.java"
+        },
+        "2": {
+          "name": "entity.name.label.java"
+        }
+      }
+    },
+    {
+      "match": "\\bwhen\\b(?=\\s.*(?:->|:\\s*$))",
+      "name": "keyword.control.when.java"
+    },
+    {
+      "match": "::",
+      "name": "keyword.operator.method-reference.java"
+    },
+    {
+      "match": "(:)(?=\\s*(?://.*)?$)",
+      "captures": {
+        "1": {
+          "name": "punctuation.separator.case.java"
+        }
+      }
+    }
+  ]
+}
