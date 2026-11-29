@@ -1,6 +1,6 @@
 {
   "scopeName": "shell-expansions.injection",
-  "injectionSelector": "L:source.shell -string.quoted.single -comment",
+  "injectionSelector": "L:source.shell -string.quoted.single -comment, L:meta.embedded.block.shell -string.quoted.single -comment, L:meta.embedded.line.shell -string.quoted.single -comment",
   "patterns": [
     {
       "begin": "\\$\\(\\(",

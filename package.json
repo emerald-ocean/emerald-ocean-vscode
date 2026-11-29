@@ -86,21 +86,24 @@
         "scopeName": "shell-expansions.injection",
         "path": "./syntaxes/shell-expansions.tmLanguage.json",
         "injectTo": [
-          "source.shell"
+          "source.shell",
+          "source.yaml"
         ]
       },
       {
         "scopeName": "shell-words.injection",
         "path": "./syntaxes/shell-words.tmLanguage.json",
         "injectTo": [
-          "source.shell"
+          "source.shell",
+          "source.yaml"
         ]
       },
       {
         "scopeName": "shell-ansi-c.injection",
         "path": "./syntaxes/shell-ansi-c.tmLanguage.json",
         "injectTo": [
-          "source.shell"
+          "source.shell",
+          "source.yaml"
         ]
       },
       {
@@ -123,6 +126,28 @@
         "injectTo": [
           "source.zig"
         ]
+      },
+      {
+        "scopeName": "yaml-shell.injection",
+        "path": "./syntaxes/yaml-shell.tmLanguage.json",
+        "injectTo": [
+          "source.yaml"
+        ],
+        "embeddedLanguages": {
+          "meta.embedded.block.shell": "shellscript",
+          "meta.embedded.line.shell": "shellscript"
+        }
+      },
+      {
+        "scopeName": "github-expressions.injection",
+        "path": "./syntaxes/github-expressions.tmLanguage.json",
+        "injectTo": [
+          "source.yaml"
+        ]
+      },
+      {
+        "scopeName": "source.shell.embedded",
+        "path": "./syntaxes/shell-embedded.tmLanguage.json"
       },
       {
         "scopeName": "javadoc-tags.injection",

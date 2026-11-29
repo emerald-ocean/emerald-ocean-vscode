@@ -1,0 +1,74 @@
+{
+  "scopeName": "yaml-shell.injection",
+  "injectionSelector": "L:source.yaml -comment -string.quoted -meta.embedded",
+  "patterns": [
+    {
+      "begin": "(?<=\\brun: |\\bscript: |\\bbefore_script: |\\bafter_script: |\\bcmds: |\\bcmd: |\\bsh: )([|>][-+0-9]*)[ \\t]*$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.control.flow.block-scalar.literal.yaml"
+        }
+      },
+      "end": "\\G(?=\\S)|^(?=\\S)",
+      "contentName": "meta.embedded.block.shell",
+      "patterns": [
+        {
+          "include": "source.shell.embedded"
+        }
+      ]
+    },
+    {
+      "match": "(?<=\\brun: |\\bscript: |\\bbefore_script: |\\bafter_script: |\\bcmds: |\\bcmd: |\\bsh: )(?![|>\\s])(.+)$",
+      "captures": {
+        "1": {
+          "name": "meta.embedded.line.shell",
+          "patterns": [
+            {
+              "include": "source.shell.embedded"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "begin": "(?<=\\brun:|\\bscript:|\\bbefore_script:|\\bafter_script:|\\bcmds:|\\bsh:)[ \\t]*$",
+      "end": "\\G(?=[^\\s-])|^(?=[^\\s-])",
+      "patterns": [
+        {
+          "begin": "(?<=^[ \\t]*)(-)[ \\t]+([|>][-+0-9]*)[ \\t]*$",
+          "beginCaptures": {
+            "1": {
+              "name": "punctuation.definition.block.sequence.item.yaml"
+            },
+            "2": {
+              "name": "keyword.control.flow.block-scalar.literal.yaml"
+            }
+          },
+          "end": "\\G(?=[^\\s])|^(?=[ \\t]*-)",
+          "contentName": "meta.embedded.block.shell",
+          "patterns": [
+            {
+              "include": "source.shell.embedded"
+            }
+          ]
+        },
+        {
+          "match": "(?<=^[ \\t]*)(-)[ \\t]+(?![|>])(.+)$",
+          "captures": {
+            "1": {
+              "name": "punctuation.definition.block.sequence.item.yaml"
+            },
+            "2": {
+              "name": "meta.embedded.line.shell",
+              "patterns": [
+                {
+                  "include": "source.shell.embedded"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

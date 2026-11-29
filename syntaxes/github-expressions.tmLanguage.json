@@ -1,0 +1,33 @@
+{
+  "scopeName": "github-expressions.injection",
+  "injectionSelector": "L:source.yaml -comment",
+  "patterns": [
+    {
+      "match": "(\\$\\{\\{)(.*?)(\\}\\})",
+      "captures": {
+        "1": {
+          "name": "punctuation.section.embedded.begin.github"
+        },
+        "2": {
+          "patterns": [
+            {
+              "match": "'[^']*'",
+              "name": "string.quoted.single.github"
+            },
+            {
+              "match": "[A-Za-z_][\\w-]*",
+              "name": "variable.other.github"
+            },
+            {
+              "match": "[^\\w\\s']+",
+              "name": "punctuation.separator.github"
+            }
+          ]
+        },
+        "3": {
+          "name": "punctuation.section.embedded.end.github"
+        }
+      }
+    }
+  ]
+}
