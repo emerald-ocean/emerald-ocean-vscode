@@ -90,6 +90,20 @@
         ]
       },
       {
+        "scopeName": "zig-captures.injection",
+        "path": "./syntaxes/zig-captures.tmLanguage.json",
+        "injectTo": [
+          "source.zig"
+        ]
+      },
+      {
+        "scopeName": "zig-format.injection",
+        "path": "./syntaxes/zig-format.tmLanguage.json",
+        "injectTo": [
+          "source.zig"
+        ]
+      },
+      {
         "scopeName": "javadoc-tags.injection",
         "path": "./syntaxes/javadoc-tags.tmLanguage.json",
         "injectTo": [

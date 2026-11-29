@@ -17,7 +17,7 @@ Then pick **Emerald Ocean** under *Preferences: Color Theme*.
 
 ## Semantic highlighting
 
-The theme enables semantic highlighting, so language servers that provide semantic tokens (gopls, TypeScript, rust-analyzer, jdtls) colour type definitions, struct fields, parameters and constants the same way as the Neovim theme.
+The theme enables semantic highlighting, so language servers that provide semantic tokens (gopls, TypeScript, rust-analyzer, zls, jdtls) colour type definitions, struct fields, parameters and constants the same way as the Neovim theme.
 
 For Go, gopls sends semantic tokens only when asked. Without them, VS Code's Go grammar cannot tell a package from a type (`time` in `time.Time`), a field from a variable (`s.store`), or a field definition from a composite literal key. Turn them on, but leave keywords and strings to the theme so declaration keywords and string quotes keep their colours:
 
@@ -34,9 +34,11 @@ For Rust, rust-analyzer colours strings inside macros (`println!`, `format!`) as
 "rust-analyzer.semanticHighlighting.strings.enable": false
 ```
 
+For Zig, keep the Zig extension's default `"zig.zls.semanticTokens": "partial"`: with `full`, zls sends most names as plain variables.
+
 ## Grammar fixes
 
-The extension adds small injection grammars, so JSON in JavaScript and TypeScript strings, format specifiers (`%s`) in JavaScript, TypeScript and Java strings, route placeholders (`/:id`, `/$id`, `/$(id)`, `/{id}`) in JavaScript, TypeScript and Go, and the quotes in Go struct tags are coloured like in Neovim. They also fill gaps in VS Code's own grammars: Java labels, `when` guards, method references and `case` colons, and Rust closure pipes.
+The extension adds small injection grammars, so JSON in JavaScript and TypeScript strings, format specifiers (`%s`) in JavaScript, TypeScript and Java strings, route placeholders (`/:id`, `/$id`, `/$(id)`, `/{id}`) in JavaScript, TypeScript and Go, and the quotes in Go struct tags are coloured like in Neovim. They also fill gaps in VS Code's own grammars: Java labels, `when` guards, method references and `case` colons, Rust closure and Zig capture pipes, and Zig format placeholders (`{s}`).
 
 ## Development
 

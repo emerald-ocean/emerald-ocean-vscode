@@ -1,0 +1,10 @@
+{
+  "scopeName": "zig-format.injection",
+  "injectionSelector": "L:string.quoted.double.zig",
+  "patterns": [
+    {
+      "match": "(?<!\\{)\\{[^{}\\s\"]*\\}",
+      "name": "constant.other.placeholder.zig"
+    }
+  ]
+}

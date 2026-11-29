@@ -353,6 +353,9 @@
         "constant.language.boolean.false.tsx",
         "constant.language.java",
         "constant.language.bool.rust",
+        "constant.language.boolean.zig",
+        "constant.language.null.zig",
+        "constant.language.undefined.zig",
         "constant.language.null.js",
         "constant.language.undefined.js",
         "constant.language.null.ts",
@@ -401,7 +404,9 @@
       "name": "Closure and capture delimiters",
       "scope": [
         "punctuation.definition.parameters.closure.begin.rust",
-        "punctuation.definition.parameters.closure.end.rust"
+        "punctuation.definition.parameters.closure.end.rust",
+        "punctuation.definition.parameters.capture.begin.zig",
+        "punctuation.definition.parameters.capture.end.zig"
       ],
       "settings": {
         "foreground": "{{.emerald4}}"
@@ -468,6 +473,7 @@
         "entity.name.type.numeric.rust",
         "entity.name.type.primitive.rust",
         "variable.other.metavariable.specifier.rust",
+        "keyword.structure.zig",
         "keyword.other.import.java",
         "keyword.other.package.java"
       ],
@@ -487,6 +493,13 @@
         "punctuation.accessor",
         "keyword.control.flow.block-scalar"
       ],
+      "settings": {
+        "foreground": "{{.foam3}}"
+      }
+    },
+    {
+      "name": "Zig brackets",
+      "scope": "source.zig",
       "settings": {
         "foreground": "{{.foam3}}"
       }
@@ -514,7 +527,8 @@
         "entity.name.struct",
         "entity.other.inherited-class",
         "support.type",
-        "support.class"
+        "support.class",
+        "entity.name.error.zig"
       ],
       "settings": {
         "foreground": "{{.lagoon4}}"
@@ -830,6 +844,11 @@
     "generic:rust": "{{.foam5}}",
     "formatSpecifier:rust": "{{.emerald4}}",
     "escapeSequence:rust": "{{.emerald4}}",
+    "errorTag:zig": "{{.lagoon4}}",
+    "typeParameter.declaration:zig": {
+      "foreground": "{{.lagoon4}}",
+      "italic": true
+    },
     "keyword.documentation:java": {
       "foreground": "{{.anemone4}}",
       "italic": true
@@ -842,6 +861,8 @@
     "static:rust": "{{.biolume3}}",
     "static.mutable:rust": "{{.foam5}}",
     "property.readonly.static:java": "{{.biolume3}}",
+    "variable.static:zig": "{{.biolume3}}",
+    "variable.mutable.static:zig": "{{.foam5}}",
     "*.documentation:java": "{{.sea4}}"
   }
 }

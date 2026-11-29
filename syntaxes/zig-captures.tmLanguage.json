@@ -1,0 +1,33 @@
+{
+  "scopeName": "zig-captures.injection",
+  "injectionSelector": "L:source.zig -string -comment",
+  "patterns": [
+    {
+      "match": "(?<=\\)\\s|\\bcatch\\s|=>\\s|\\belse\\s)(\\|)([^|]*)(\\|)",
+      "captures": {
+        "1": {
+          "name": "punctuation.definition.parameters.capture.begin.zig"
+        },
+        "2": {
+          "patterns": [
+            {
+              "match": "[A-Za-z_][A-Za-z0-9_]*",
+              "name": "variable.parameter.capture.zig"
+            },
+            {
+              "match": "\\*",
+              "name": "keyword.operator.pointer.zig"
+            },
+            {
+              "match": ",",
+              "name": "punctuation.comma.zig"
+            }
+          ]
+        },
+        "3": {
+          "name": "punctuation.definition.parameters.capture.end.zig"
+        }
+      }
+    }
+  ]
+}
