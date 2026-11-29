@@ -287,6 +287,7 @@
         "string.regexp",
         "constant.other.rune",
         "string.quoted.rune punctuation.definition.string",
+        "string.quoted.single.char.rust punctuation.definition.char.rust",
         "string.quoted.single.java punctuation.definition.string"
       ],
       "settings": {
@@ -306,7 +307,8 @@
       "name": "String quotes",
       "scope": [
         "punctuation.definition.string",
-        "punctuation.support.type.property-name"
+        "punctuation.support.type.property-name",
+        "string.quoted.byte.raw.rust"
       ],
       "settings": {
         "foreground": "{{.foam5}}"
@@ -350,6 +352,7 @@
         "constant.language.boolean.true.tsx",
         "constant.language.boolean.false.tsx",
         "constant.language.java",
+        "constant.language.bool.rust",
         "constant.language.null.js",
         "constant.language.undefined.js",
         "constant.language.null.ts",
@@ -395,13 +398,26 @@
       }
     },
     {
+      "name": "Closure and capture delimiters",
+      "scope": [
+        "punctuation.definition.parameters.closure.begin.rust",
+        "punctuation.definition.parameters.closure.end.rust"
+      ],
+      "settings": {
+        "foreground": "{{.emerald4}}"
+      }
+    },
+    {
       "name": "Numbers, booleans, nil, constants",
       "scope": [
         "constant.numeric",
         "constant.language",
         "constant.other",
         "variable.other.constant",
-        "support.constant"
+        "support.constant",
+        "constant.numeric entity.name.type.numeric.rust",
+        "constant.numeric.decimal.rust punctuation.separator.dot.decimal.rust",
+        "constant.numeric.decimal.rust keyword.operator.exponent.rust"
       ],
       "settings": {
         "foreground": "{{.foam5}}"
@@ -447,6 +463,11 @@
         "storage.type",
         "support.type.primitive",
         "support.type.builtin",
+        "keyword.other.fn.rust",
+        "meta.use.rust keyword.other.rust",
+        "entity.name.type.numeric.rust",
+        "entity.name.type.primitive.rust",
+        "variable.other.metavariable.specifier.rust",
         "keyword.other.import.java",
         "keyword.other.package.java"
       ],
@@ -585,11 +606,22 @@
         "meta.attribute",
         "meta.preprocessor",
         "keyword.control.directive",
+        "entity.name.type.lifetime.rust",
+        "punctuation.definition.lifetime.rust",
+        "variable.other.metavariable.name.rust",
+        "keyword.operator.macro.dollar.rust",
         "punctuation.definition.annotation.java",
         "meta.declaration.annotation.java storage.modifier.java"
       ],
       "settings": {
         "foreground": "{{.anemone4}}"
+      }
+    },
+    {
+      "name": "Rust attribute arguments",
+      "scope": "meta.attribute.rust",
+      "settings": {
+        "foreground": "{{.foam5}}"
       }
     },
     {
@@ -784,6 +816,20 @@
     "string": "{{.biolume4}}",
     "number": "{{.foam5}}",
     "operator": "{{.foam3}}",
+    "builtinType:rust": "{{.emerald3}}",
+    "selfTypeKeyword:rust": "{{.lagoon4}}",
+    "typeAlias.defaultLibrary:rust": "{{.lagoon4}}",
+    "boolean:rust": "{{.emerald4}}",
+    "label:rust": "{{.emerald4}}",
+    "lifetime:rust": "{{.anemone4}}",
+    "attribute:rust": "{{.anemone4}}",
+    "builtinAttribute:rust": "{{.anemone4}}",
+    "keyword.attribute:rust": "{{.anemone4}}",
+    "derive:rust": "{{.lagoon4}}",
+    "attributeBracket:rust": "{{.foam3}}",
+    "generic:rust": "{{.foam5}}",
+    "formatSpecifier:rust": "{{.emerald4}}",
+    "escapeSequence:rust": "{{.emerald4}}",
     "keyword.documentation:java": {
       "foreground": "{{.anemone4}}",
       "italic": true
@@ -792,6 +838,9 @@
       "foreground": "{{.foam5}}",
       "italic": false
     },
+    "const:rust": "{{.biolume3}}",
+    "static:rust": "{{.biolume3}}",
+    "static.mutable:rust": "{{.foam5}}",
     "property.readonly.static:java": "{{.biolume3}}",
     "*.documentation:java": "{{.sea4}}"
   }

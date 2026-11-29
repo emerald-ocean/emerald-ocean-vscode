@@ -28,9 +28,15 @@ For Go, gopls sends semantic tokens only when asked. Without them, VS Code's Go 
 }
 ```
 
+For Rust, rust-analyzer colours strings inside macros (`println!`, `format!`) as one token, quotes included. Leave strings to the grammar; format placeholders and escapes still come from rust-analyzer:
+
+```json
+"rust-analyzer.semanticHighlighting.strings.enable": false
+```
+
 ## Grammar fixes
 
-The extension adds small injection grammars, so JSON in JavaScript and TypeScript strings, format specifiers (`%s`) in JavaScript, TypeScript and Java strings, route placeholders (`/:id`, `/$id`, `/$(id)`, `/{id}`) in JavaScript, TypeScript and Go, and the quotes in Go struct tags are coloured like in Neovim. They also fill gaps in VS Code's own grammars: Java labels, `when` guards, method references and `case` colons.
+The extension adds small injection grammars, so JSON in JavaScript and TypeScript strings, format specifiers (`%s`) in JavaScript, TypeScript and Java strings, route placeholders (`/:id`, `/$id`, `/$(id)`, `/{id}`) in JavaScript, TypeScript and Go, and the quotes in Go struct tags are coloured like in Neovim. They also fill gaps in VS Code's own grammars: Java labels, `when` guards, method references and `case` colons, and Rust closure pipes.
 
 ## Development
 

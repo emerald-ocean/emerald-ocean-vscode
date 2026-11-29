@@ -83,6 +83,13 @@
         ]
       },
       {
+        "scopeName": "rust-closures.injection",
+        "path": "./syntaxes/rust-closures.tmLanguage.json",
+        "injectTo": [
+          "source.rust"
+        ]
+      },
+      {
         "scopeName": "javadoc-tags.injection",
         "path": "./syntaxes/javadoc-tags.tmLanguage.json",
         "injectTo": [
