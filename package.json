@@ -146,6 +146,27 @@
         ]
       },
       {
+        "scopeName": "toml-namespaces.injection",
+        "path": "./syntaxes/toml-namespaces.tmLanguage.json",
+        "injectTo": [
+          "source.toml"
+        ]
+      },
+      {
+        "scopeName": "toml-strings.injection",
+        "path": "./syntaxes/toml-strings.tmLanguage.json",
+        "injectTo": [
+          "source.toml"
+        ]
+      },
+      {
+        "scopeName": "toml-array-strings.injection",
+        "path": "./syntaxes/toml-array-strings.tmLanguage.json",
+        "injectTo": [
+          "source.toml"
+        ]
+      },
+      {
         "scopeName": "source.shell.embedded",
         "path": "./syntaxes/shell-embedded.tmLanguage.json"
       },

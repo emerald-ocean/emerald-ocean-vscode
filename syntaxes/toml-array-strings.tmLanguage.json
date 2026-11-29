@@ -1,0 +1,86 @@
+{
+  "scopeName": "toml-array-strings.injection",
+  "injectionSelector": "L:meta.array.toml -comment -string",
+  "patterns": [
+    {
+      "begin": "\"\"\"",
+      "end": "(\"{0,2})(\"\"\")(?!\")",
+      "beginCaptures": {
+        "0": {
+          "name": "punctuation.definition.string.begin.toml"
+        }
+      },
+      "endCaptures": {
+        "1": {
+          "name": "string.quoted.triple.basic.block.toml"
+        },
+        "2": {
+          "name": "punctuation.definition.string.end.toml"
+        }
+      },
+      "contentName": "string.quoted.triple.basic.block.toml",
+      "patterns": [
+        {
+          "include": "#escape"
+        }
+      ]
+    },
+    {
+      "begin": "'''",
+      "end": "('{0,2})(''')(?!')",
+      "beginCaptures": {
+        "0": {
+          "name": "punctuation.definition.string.begin.toml"
+        }
+      },
+      "endCaptures": {
+        "1": {
+          "name": "string.quoted.triple.literal.block.toml"
+        },
+        "2": {
+          "name": "punctuation.definition.string.end.toml"
+        }
+      },
+      "contentName": "string.quoted.triple.literal.block.toml"
+    },
+    {
+      "match": "(\")((?:[^\"\\\\]|\\\\.)*)(\")",
+      "captures": {
+        "1": {
+          "name": "punctuation.definition.string.begin.toml"
+        },
+        "2": {
+          "name": "string.quoted.single.basic.line.toml",
+          "patterns": [
+            {
+              "include": "#escape"
+            }
+          ]
+        },
+        "3": {
+          "name": "punctuation.definition.string.end.toml"
+        }
+      }
+    },
+    {
+      "match": "(')([^']*)(')",
+      "captures": {
+        "1": {
+          "name": "punctuation.definition.string.begin.toml"
+        },
+        "2": {
+          "name": "string.quoted.single.literal.line.toml"
+        },
+        "3": {
+          "name": "punctuation.definition.string.end.toml"
+        }
+      }
+    }
+  ],
+  "repository": {
+    "escape": {
+      "match": "\\\\(?:[btnfr\"\\\\]|u\\h{4}|U\\h{8}|$)",
+      "name": "constant.character.escape.toml"
+    }
+  }
+}

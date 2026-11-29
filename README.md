@@ -38,7 +38,7 @@ For Zig, keep the Zig extension's default `"zig.zls.semanticTokens": "partial"`:
 
 ## Grammar fixes
 
-The extension adds small injection grammars, so JSON in JavaScript and TypeScript strings, format specifiers (`%s`) in JavaScript, TypeScript and Java strings and shell `printf` formats, route placeholders (`/:id`, `/$id`, `/$(id)`, `/{id}`) in JavaScript, TypeScript and Go, and the quotes in Go struct tags are coloured like in Neovim. They also fill gaps in VS Code's own grammars: Java labels, `when` guards, method references and `case` colons, shell arithmetic (`$((...))`), numbers and paths in assignments, redirect targets, builtin variables such as `$HOME`, zsh expansion flags, modifiers and glob qualifiers, Rust closure and Zig capture pipes, Zig format placeholders (`{s}`), shell in YAML `run`/`script` values, and GitHub Actions expressions (`${{ env.NAME }}`).
+The extension adds small injection grammars, so JSON in JavaScript and TypeScript strings, format specifiers (`%s`) in JavaScript, TypeScript and Java strings and shell `printf` formats, route placeholders (`/:id`, `/$id`, `/$(id)`, `/{id}`) in JavaScript, TypeScript and Go, and the quotes in Go struct tags are coloured like in Neovim. They also fill gaps in VS Code's own grammars: Java labels, `when` guards, method references and `case` colons, shell arithmetic (`$((...))`), numbers and paths in assignments, redirect targets, builtin variables such as `$HOME`, zsh expansion flags, modifiers and glob qualifiers, Rust closure and Zig capture pipes, Zig format placeholders (`{s}`), shell in YAML `run`/`script` values, GitHub Actions expressions (`${{ env.NAME }}`), the namespace part of TOML dotted keys, and TOML string quotes.
 
 ## Development
 

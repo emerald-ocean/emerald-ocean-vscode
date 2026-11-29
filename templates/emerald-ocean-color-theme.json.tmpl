@@ -319,10 +319,13 @@
       }
     },
     {
-      "name": "JSON and YAML keys",
+      "name": "JSON, YAML and TOML keys",
       "scope": [
         "support.type.property-name.json",
-        "entity.name.tag.yaml"
+        "entity.name.tag.yaml",
+        "support.type.property-name.toml",
+        "support.type.property-name.table.toml",
+        "support.type.property-name.array.toml"
       ],
       "settings": {
         "foreground": "{{.emerald3}}"
@@ -360,6 +363,7 @@
         "constant.language.boolean.zig",
         "constant.language.null.zig",
         "constant.language.undefined.zig",
+        "constant.language.boolean.toml",
         "constant.language.null.js",
         "constant.language.undefined.js",
         "constant.language.null.ts",
@@ -402,7 +406,9 @@
         "punctuation.definition.template-expression",
         "constant.character.format",
         "punctuation.definition.string.heredoc",
-        "string.unquoted.path.redirect.shell"
+        "string.unquoted.path.redirect.shell",
+        "meta.table.toml support.type.property-name.table.toml",
+        "meta.array.table.toml support.type.property-name.array.toml"
       ],
       "settings": {
         "foreground": "{{.emerald4}}"
