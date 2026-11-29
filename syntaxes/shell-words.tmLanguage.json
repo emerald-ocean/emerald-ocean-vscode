@@ -29,6 +29,32 @@
       }
     },
     {
+      "match": "(?<=\\brepeat )\\d+\\b",
+      "name": "constant.numeric.integer.shell"
+    },
+    {
+      "match": "(?<=== |!= )(?=[^\\s\"'$])[^\\s\\]]+",
+      "name": "string.regexp.glob.shell"
+    },
+    {
+      "match": "(?<=[\\w*?\\]])(\\()([.@/=*^:+\\-0-9NDnoOLlmaAcuUgGrwxsStTfeFkKIpP%]+)(\\))(?=[\\s;|&)]|$)",
+      "captures": {
+        "1": {
+          "name": "punctuation.definition.glob-qualifier.shell"
+        },
+        "2": {
+          "name": "string.regexp.glob-qualifier.shell"
+        },
+        "3": {
+          "name": "punctuation.definition.glob-qualifier.shell"
+        }
+      }
+    },
+    {
+      "match": "(?<=\\s)\\}(?=\\s*(?:$|;|#))",
+      "name": "punctuation.definition.group.shell"
+    },
+    {
       "match": "(?<==)\\d+(?=[\\s;)&|]|$)",
       "name": "constant.numeric.integer.shell"
     },
