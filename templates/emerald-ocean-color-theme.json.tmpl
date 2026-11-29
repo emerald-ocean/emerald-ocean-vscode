@@ -233,6 +233,15 @@
       }
     },
     {
+      "name": "HTML comment markers",
+      "scope": [
+        "punctuation.definition.comment.html"
+      ],
+      "settings": {
+        "foreground": "{{.emerald3}}"
+      }
+    },
+    {
       "name": "Doc comment tags",
       "scope": [
         "keyword.other.documentation.javadoc.java",
@@ -301,7 +310,22 @@
     {
       "name": "Markdown inline code",
       "scope": [
-        "markup.inline.raw"
+        "markup.inline.raw",
+        "markup.inline.raw.string.markdown punctuation.definition.raw.markdown"
+      ],
+      "settings": {
+        "foreground": "{{.foam5}}"
+      }
+    },
+    {
+      "name": "Markdown text",
+      "scope": [
+        "meta.paragraph.markdown",
+        "markup.table.markdown",
+        "punctuation.definition.italic.markdown",
+        "punctuation.definition.strikethrough.markdown",
+        "markup.list.numbered.markdown",
+        "markup.list.unnumbered.markdown"
       ],
       "settings": {
         "foreground": "{{.foam5}}"
@@ -407,8 +431,14 @@
         "constant.character.format",
         "punctuation.definition.string.heredoc",
         "string.unquoted.path.redirect.shell",
+        "fenced_code.block.language",
         "meta.table.toml support.type.property-name.table.toml",
-        "meta.array.table.toml support.type.property-name.array.toml"
+        "meta.array.table.toml support.type.property-name.array.toml",
+        "punctuation.definition.tag.begin.html",
+        "punctuation.definition.tag.end.html",
+        "punctuation.definition.tasklist.begin.markdown",
+        "punctuation.definition.tasklist.end.markdown",
+        "constant.character.entity.markdown"
       ],
       "settings": {
         "foreground": "{{.emerald4}}"
@@ -510,7 +540,8 @@
         "keyword.control.flow.block-scalar",
         "entity.other.document.begin.yaml",
         "entity.other.document.end.yaml",
-        "storage.modifier.chomping-indicator.yaml"
+        "storage.modifier.chomping-indicator.yaml",
+        "meta.separator.markdown"
       ],
       "settings": {
         "foreground": "{{.foam3}}"
@@ -795,7 +826,8 @@
       "name": "Markdown headings",
       "scope": [
         "markup.heading",
-        "entity.name.section"
+        "entity.name.section",
+        "markup.heading punctuation.definition.heading.markdown"
       ],
       "settings": {
         "foreground": "{{.emerald4}}",
@@ -803,13 +835,24 @@
       }
     },
     {
+      "name": "Markdown setext headings",
+      "scope": [
+        "markup.heading.setext"
+      ],
+      "settings": {
+        "foreground": "{{.emerald3}}",
+        "fontStyle": "bold"
+      }
+    },
+    {
       "name": "Markdown bold",
       "scope": [
-        "markup.bold"
+        "markup.bold",
+        "punctuation.definition.bold.markdown"
       ],
       "settings": {
         "fontStyle": "bold",
-        "foreground": null
+        "foreground": "{{.reef4}}"
       }
     },
     {
@@ -823,19 +866,69 @@
       }
     },
     {
+      "name": "Markdown bold italic",
+      "scope": [
+        "markup.bold markup.italic",
+        "markup.italic markup.bold"
+      ],
+      "settings": {
+        "fontStyle": "italic bold",
+        "foreground": null
+      }
+    },
+    {
+      "name": "Markdown code fences",
+      "scope": [
+        "markup.fenced_code.block.markdown punctuation.definition.markdown"
+      ],
+      "settings": {
+        "foreground": "{{.foam4}}"
+      }
+    },
+    {
+      "name": "Markdown italic markers in bold",
+      "scope": [
+        "markup.bold punctuation.definition.italic.markdown"
+      ],
+      "settings": {
+        "foreground": "{{.reef4}}"
+      }
+    },
+    {
       "name": "Markdown links",
       "scope": [
         "markup.underline.link",
-        "string.other.link"
+        "string.other.link",
+        "meta.link.inline.markdown punctuation",
+        "meta.link.reference.markdown punctuation",
+        "meta.image.inline.markdown punctuation",
+        "meta.link.inet.markdown punctuation",
+        "meta.link.reference.markdown constant.other.reference.link.markdown"
       ],
       "settings": {
         "foreground": "{{.sea5}}"
       }
     },
     {
+      "name": "Markdown link labels",
+      "scope": [
+        "string.other.link.title.markdown",
+        "string.other.link.description.markdown",
+        "string.other.link.description.title.markdown",
+        "string.other.link.description.title.markdown punctuation.definition.string",
+        "meta.link.reference.def.markdown constant.other.reference.link.markdown",
+        "meta.link.reference.def.markdown punctuation.definition.constant.markdown",
+        "markup.checkbox.mark.markdown"
+      ],
+      "settings": {
+        "foreground": "{{.lagoon4}}"
+      }
+    },
+    {
       "name": "Markdown quotes",
       "scope": [
-        "markup.quote"
+        "markup.quote",
+        "markup.quote meta.paragraph.markdown"
       ],
       "settings": {
         "foreground": "{{.foam2}}",
@@ -843,10 +936,20 @@
       }
     },
     {
+      "name": "Markdown emphasis markers in quotes",
+      "scope": [
+        "markup.quote punctuation.definition.bold.markdown",
+        "markup.quote punctuation.definition.italic.markdown"
+      ],
+      "settings": {
+        "foreground": "{{.foam2}}"
+      }
+    },
+    {
       "name": "Markdown lists",
       "scope": [
         "punctuation.definition.list",
-        "markup.list"
+        "punctuation.definition.list.begin.markdown"
       ],
       "settings": {
         "foreground": "{{.emerald4}}"

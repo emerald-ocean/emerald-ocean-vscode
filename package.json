@@ -87,7 +87,8 @@
         "path": "./syntaxes/shell-expansions.tmLanguage.json",
         "injectTo": [
           "source.shell",
-          "source.yaml"
+          "source.yaml",
+          "text.html.markdown"
         ]
       },
       {
@@ -95,7 +96,8 @@
         "path": "./syntaxes/shell-words.tmLanguage.json",
         "injectTo": [
           "source.shell",
-          "source.yaml"
+          "source.yaml",
+          "text.html.markdown"
         ]
       },
       {
@@ -103,7 +105,8 @@
         "path": "./syntaxes/shell-ansi-c.tmLanguage.json",
         "injectTo": [
           "source.shell",
-          "source.yaml"
+          "source.yaml",
+          "text.html.markdown"
         ]
       },
       {
@@ -169,6 +172,20 @@
       {
         "scopeName": "source.shell.embedded",
         "path": "./syntaxes/shell-embedded.tmLanguage.json"
+      },
+      {
+        "scopeName": "markdown-inline.injection",
+        "path": "./syntaxes/markdown-inline.tmLanguage.json",
+        "injectTo": [
+          "text.html.markdown"
+        ]
+      },
+      {
+        "scopeName": "markdown-list-shell.injection",
+        "path": "./syntaxes/markdown-list-shell.tmLanguage.json",
+        "injectTo": [
+          "text.html.markdown"
+        ]
       },
       {
         "scopeName": "javadoc-tags.injection",

@@ -1,0 +1,19 @@
+{
+  "scopeName": "markdown-list-shell.injection",
+  "injectionSelector": "L:markup.list meta.embedded.block.shellscript -meta.embedded.line.shell",
+  "patterns": [
+    {
+      "match": "(?<=^[ \\t]*)(?![`~]{3})(\\S.*)$",
+      "captures": {
+        "1": {
+          "patterns": [
+            {
+              "include": "source.shell.embedded"
+            }
+          ],
+          "name": "meta.embedded.line.shell"
+        }
+      }
+    }
+  ]
+}

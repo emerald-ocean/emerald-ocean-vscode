@@ -1,6 +1,6 @@
 {
   "scopeName": "shell-words.injection",
-  "injectionSelector": "L:source.shell -string.quoted -comment, L:meta.embedded.block.shell -string.quoted -comment, L:meta.embedded.line.shell -string.quoted -comment",
+  "injectionSelector": "L:source.shell -string.quoted -comment, L:meta.embedded.block.shellscript -string.quoted -comment, L:meta.embedded.block.shell -string.quoted -comment, L:meta.embedded.line.shell -string.quoted -comment",
   "patterns": [
     {
       "match": "(?<=\\bprintf )(?:(--|-v\\s+\\w+)\\s+)?(')([^']*)(')",
